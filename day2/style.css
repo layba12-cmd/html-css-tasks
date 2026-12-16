@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: #f7f4ef;
+    color: #343434;
+}
+
+.page {
+    max-width: 650px;
+    margin: auto;
+}
+
+h1 {
+    color: #76523b;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    background: white;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #3f6b5b;
+}
+
+/* Different ordered list marker styles */
+.task-list {
+    list-style-type: upper-roman;
+}
+
+.weekend-list {
+    list-style-type: lower-alpha;
+}
+
+/* Different unordered list marker styles */
+.hobby-list {
+    list-style-type: square;
+}
+
+li {
+    padding: 5px;
+    margin: 3px 0;
+}

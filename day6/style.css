@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background: #15162c;
+}
+
+.site-header {
+    min-height: 76px;
+    padding: 12px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #101126;
+}
+
+.club-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.club-name img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    gap: 12px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.menu a:hover {
+    background: #a50044;
+}
+
+.menu a:active {
+    background: #edbb00;
+    color: #15162c;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+        linear-gradient(90deg, rgba(12, 13, 34, .88), rgba(12, 13, 34, .25)),
+        url("stadium.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.tagline {
+    color: #edbb00;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    margin: 18px 0;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #e4e4e8;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #a50044;
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background: #edbb00;
+    color: #15162c;
+}
+
+.story {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 75px 9%;
+    background: #ffffff;
+    color: #20213b;
+}
+
+.story-text {
+    flex: 1;
+}
+
+.story h2,
+.honours h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.story-text > p:last-child {
+    line-height: 1.8;
+}
+
+.story img {
+    width: 42%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.honours {
+    text-align: center;
+    padding: 65px 8%;
+    background: #20213b;
+}
+
+.honour-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.honour-items div {
+    min-width: 160px;
+    padding: 22px;
+    background: #303151;
+    border-radius: 8px;
+}
+
+.honour-items strong,
+.honour-items span {
+    display: block;
+}
+
+.honour-items strong {
+    color: #edbb00;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #a50044;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .story {
+        flex-direction: column;
+    }
+
+    .story img {
+        width: 100%;
+    }
+}

@@ -1,0 +1,61 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f8;
+    color: #263238;
+    padding: 35px;
+}
+
+/* Element selector */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #245b73;
+    margin-bottom: 10px;
+}
+
+/* Class selector */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-card {
+    width: 260px;
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #d8e1e5;
+    border-radius: 10px;
+}
+
+.profile-card h2 {
+    margin-bottom: 12px;
+    color: #245b73;
+}
+
+/* ID selector */
+#student-one {
+    color: #b45309;
+}
+
+/* Multiple classes on one element */
+.featured {
+    border-top: 5px solid #e5a13a;
+}
+
+.course {
+    color: #287a65;
+    font-weight: bold;
+    margin-bottom: 12px;
+}

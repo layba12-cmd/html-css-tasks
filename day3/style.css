@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #edf2f7;
+    color: #263445;
+}
+
+.routine {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #365d8d;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #39766b;
+}
+
+/* list-style is a shorthand property */
+.morning {
+    list-style: square inside;
+}
+
+.evening {
+    list-style: circle outside;
+}
+
+.goals {
+    list-style: decimal-leading-zero inside;
+}
+
+li {
+    padding: 7px;
+    margin-bottom: 5px;
+    background-color: #f1f5f9;
+}
